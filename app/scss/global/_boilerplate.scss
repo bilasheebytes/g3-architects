@@ -1,0 +1,30 @@
+@use "../utilities/" as *;
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&display=swap");
+
+html {
+  font-size: 100%;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+  font-size: 0.9375rem;
+  color: var(--cursed-black);
+
+  @include breakpoint-up(large) {
+    font-size: 1rem;
+  }
+
+  &.noscroll {
+    overflow: hidden;
+  }
+}

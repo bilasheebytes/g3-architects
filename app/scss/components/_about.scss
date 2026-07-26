@@ -1,0 +1,136 @@
+@use "../utilities/" as *;
+
+.about {
+  &__fact {
+    .container {
+      padding-block: 1.5rem;
+
+      @include breakpoint-up(large) {
+        padding-block: 3.25rem;
+      }
+    }
+
+    &__desc {
+      max-width: 36.25rem;
+      margin-block-start: 1rem;
+
+      @include breakpoint-up(large) {
+        margin-block-start: 1.5rem;
+      }
+    }
+
+    &__grid {
+      margin-block: 3.375rem;
+      padding-inline: 1.125rem;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+
+      @include breakpoint-up(medium) {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      @include breakpoint-up(large) {
+        margin-block: 5.25rem;
+      }
+    }
+
+    &__item {
+      width: 12.5rem;
+      height: 12.5rem;
+      flex-direction: column;
+      border: 0.0625rem solid var(--princeton-orange);
+      border-radius: 0.5rem;
+
+      @include breakpoint-up(medium) {
+        width: 8.5rem;
+        height: 8.5rem;
+      }
+
+      @include breakpoint-up(large) {
+        width: 12.5rem;
+        height: 12.5rem;
+      }
+
+      img {
+        width: 2.8125rem;
+        height: 2.8125rem;
+
+        @include breakpoint-up(medium) {
+          width: 1.75rem;
+          height: 1.75rem;
+        }
+
+        @include breakpoint-up(large) {
+          width: 2.8125rem;
+          height: 2.8125rem;
+        }
+      }
+
+      h3 {
+        font-size: 1.75rem;
+        font-weight: 600;
+        color: var(--black-panther);
+        margin-block: 0.625rem 0.3125rem;
+
+        @include breakpoint-up(medium) {
+          font-size: 1rem;
+        }
+
+        @include breakpoint-up(large) {
+          font-size: 1.75rem;
+        }
+      }
+
+      p {
+        font-size: 1rem;
+        font-weight: 500;
+
+        @include breakpoint-up(medium) {
+          font-size: 0.875rem;
+        }
+
+        @include breakpoint-up(large) {
+          font-size: 1rem;
+        }
+      }
+    }
+  }
+
+  &__sponsor {
+    text-align: center;
+
+    p {
+      max-width: 38.25rem;
+      margin-block: 1rem;
+      margin-inline: auto;
+
+      @include breakpoint-up(large) {
+        margin-block: 1.5rem;
+      }
+    }
+
+    &__grid {
+      margin-block: 2.625rem;
+      padding-inline: 1.125rem;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+
+      @include breakpoint-up(medium) {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1.5rem;
+      }
+
+      @include breakpoint-up(large) {
+        margin-block: 3.25rem;
+      }
+
+      img {
+        height: 1.75rem;
+
+        @include breakpoint-up(large) {
+          height: 2.5rem;
+        }
+      }
+    }
+  }
+}

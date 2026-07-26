@@ -1,0 +1,55 @@
+@use "../utilities/" as *;
+
+.footer {
+  text-align: center;
+  margin-block-start: 4rem;
+  background: var(--pale-orange);
+
+  @include breakpoint-up(large) {
+    margin-block-start: 6rem;
+  }
+
+  .container {
+    padding-block: 3.25rem;
+
+    p {
+      color: var(--cursed-black);
+      margin-block-start: 0.5rem;
+    }
+  }
+
+  &__socials {
+    margin-block-start: 1.25rem;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+
+    a {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background: var(--cerebral-grey);
+      transition: all 300ms ease-in-out;
+
+      @include breakpoint-up(medium) {
+        transform: scale(1.075);
+      }
+
+      svg {
+        width: 1.125rem;
+        height: 1.125rem;
+
+        path {
+          transition: all 300ms ease-in-out;
+        }
+      }
+
+      &:hover {
+        background: var(--princeton-orange);
+      }
+
+      &:hover svg path {
+        fill: var(--white);
+      }
+    }
+  }
+}

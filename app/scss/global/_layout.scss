@@ -1,0 +1,60 @@
+@use "../utilities/" as *;
+
+// Spacing
+.container {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  @include breakpoint-up(medium) {
+    padding-inline: 2rem;
+  }
+
+  @include breakpoint-up(xlarge) {
+    padding-inline: 0;
+  }
+}
+
+// Flexbox
+.flex {
+  display: flex;
+}
+
+.flex-ai-c {
+  align-items: center;
+}
+
+.flex-jc-c {
+  justify-content: center;
+}
+
+.flex-jc-sb {
+  justify-content: space-between;
+}
+
+// Grid
+.grid {
+  display: grid;
+}
+
+.grid-pi-c {
+  place-items: center;
+}
+
+.grid-ai-c {
+  align-items: center;
+}
+
+// Visibility
+.hide-for-mobile {
+  @include breakpoint-down(medium) {
+    display: none;
+  }
+}
+
+.hide-for-desktop {
+  @include breakpoint-up(large) {
+    display: none;
+  }
+}

@@ -1,0 +1,68 @@
+@use "../utilities/" as *;
+
+.team {
+  .container {
+    max-width: 71.75rem;
+    padding-block: 4rem;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+
+    @include breakpoint-up(medium) {
+      padding-block: 4.5rem;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3rem;
+    }
+
+    @include breakpoint-up(large) {
+      gap: 4.5rem;
+    }
+  }
+
+  &__image {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    @include breakpoint-up(large) {
+      gap: 1.25rem;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+  }
+
+  &__text {
+    text-align: center;
+
+    @include breakpoint-up(medium) {
+      text-align: left;
+    }
+
+    h2 {
+      span {
+        &:first-child {
+          font-weight: 400;
+          color: var(--gray-matter);
+        }
+
+        &:nth-of-type(2) {
+          color: var(--cursed-black);
+        }
+
+        &:last-child {
+          color: var(--princeton-orange);
+        }
+      }
+    }
+
+    p {
+      margin-block: 1.5rem 1.75rem;
+
+      @include breakpoint-up(large) {
+        margin-block: 1.75rem 2.25rem;
+      }
+    }
+  }
+}

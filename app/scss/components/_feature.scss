@@ -1,0 +1,93 @@
+@use "../utilities/" as *;
+
+.feature {
+  .container {
+    padding-block-start: 1.75rem;
+    padding-block-end: 4rem;
+    grid-template-columns: 1fr;
+    gap: 3.375rem;
+
+    @include breakpoint-up(large) {
+      padding-block-start: 4rem;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4.5rem;
+    }
+  }
+
+  &__text {
+    h2 {
+      padding-inline-start: 1rem;
+      border-left: 0.25rem solid var(--princeton-orange);
+    }
+  }
+
+  &__desc {
+    margin-block: 1.25rem 1.5rem;
+
+    @include breakpoint-up(large) {
+      margin-block: 1.75rem 2rem;
+    }
+  }
+
+  &__card {
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.25rem 1.5rem rgba(30, 40, 90, 0.08);
+
+    &:not(:last-child) {
+      margin-block-end: 1.5rem;
+    }
+
+    h3 {
+      font-size: 1.375rem;
+      margin-block-end: 0.625rem;
+    }
+
+    p {
+      width: 100%;
+
+      @include breakpoint-up(large) {
+        width: 90%;
+      }
+    }
+  }
+
+  &__image {
+    position: relative;
+
+    img {
+      width: 100%;
+    }
+  }
+
+  &__info {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: 1.75rem 1.5rem;
+    color: var(--white);
+    background: var(--princeton-orange);
+    border-radius: 0.5rem;
+
+    @include breakpoint-up(medium) {
+      padding: 2.25rem 1.875rem;
+    }
+
+    @include breakpoint-up(large) {
+      left: -2.25rem;
+    }
+
+    h3 {
+      font-size: 1.75rem;
+
+      @include breakpoint-up(medium) {
+        font-size: 2.625rem;
+      }
+    }
+
+    p {
+      font-weight: 500;
+      color: var(--white);
+    }
+  }
+}
